@@ -30,3 +30,11 @@ print(hig)
 #abv 75 on an avg
 top_stud=students[stud_avg>75]
 print("students abv 75 are:",top_stud)
+
+#lowest in each sub
+low=marks.min(axis=0)
+print(low)
+
+#count students who failed in each sub
+failed_count=(marks<40).sum(axis=0)
+print(failed_count)
