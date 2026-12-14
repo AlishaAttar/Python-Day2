@@ -12,3 +12,7 @@ peak=np.max(consumption)
 peak_hour=np.argmax(consumption)
 print("pear consumption:",peak)
 print("pear_hour:",peak_hour)
+
+# avg 
+print("avg con:",np.mean(consumption))
+print("variation:",np.std(consumption))
