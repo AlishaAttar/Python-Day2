@@ -13,3 +13,17 @@ print(df.info())
 print(df.describe())
 #find unique value 
 print((df["Category"].unique()))
+
+
+#count the occurance of each category
+print(df["Category"].value_counts())
+
+#filter the products based on price >10000
+ex_prod=df[df["Price"]>100]
+print(ex_prod)
+
+#Sort by product price
+sorted_df=df.sort_values(
+    by="Price",ascending=False
+)
+print(sorted_df)
