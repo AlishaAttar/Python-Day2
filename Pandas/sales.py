@@ -7,3 +7,9 @@ print(df.head())
 print(df.tail())
 #rows and columns
 print(df.shape)
+#understand the column datatype and not null values
+print(df.info())
+#Statistical summary
+print(df.describe())
+#find unique value 
+print((df["Category"].unique()))
