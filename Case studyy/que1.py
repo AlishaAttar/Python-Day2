@@ -20,3 +20,9 @@ missing_total_bill=tips['total_bill'].isna().sum()
 missing_tip=tips['tip'].isna().sum()
 print("\n Missing total bill values:",missing_total_bill)
 print("\n missing tips:",missing_tip)
+
+#3Fill missing tip with the median.
+median_tip=tips['tip'].median()
+tips['tip']=tips['tip'].fillna(median_tip)
+print("\nMedian tip:",median_tip)
+print("\n Missing val after filling:",tips['tip'].isna())
