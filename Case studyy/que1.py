@@ -14,3 +14,9 @@ total_bill_np=tips['total_bill'].to_numpy()
 tip_np=tips['tip'].to_numpy()
 print("Numpy array -total_bill:\n",total_bill_np[:10])
 print("Numpy array-tip:\n",tip_np[:10])
+
+#2.Detect missing val in tip and total bills
+missing_total_bill=tips['total_bill'].isna().sum()
+missing_tip=tips['tip'].isna().sum()
+print("\n Missing total bill values:",missing_total_bill)
+print("\n missing tips:",missing_tip)
