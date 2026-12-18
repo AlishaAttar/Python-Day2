@@ -24,3 +24,9 @@ mean_not_distracted=crashes['not_distracted'].mean()
 crashes['not_distracted']=crashes['not_distracted'].fillna(mean_not_distracted)
 print("Missing values in 'not distracted':",missing_not_distracted)
 print("Filled missing values with mean",mean_not_distracted,"\n")
+
+#4.Select all rows where speeding rate is greater than median
+median_speeding=crashes["speeding"].median()
+high_speeding=crashes[crashes["speeding"]>median_speeding]
+print("rows where speeding is > median(first 5 rows):")
+print(high_speeding.head(),"\n")
