@@ -17,3 +17,10 @@ print("total crashes:",total[:10])
 alcohol_series=pd.Series(crashes["alcohol"])
 print("2. Alcohol Series(first 5 values)")
 print(alcohol_series.head(),"\n")
+
+#3Check for missing values and fill missing entries in not_distracted using the column mean.
+missing_not_distracted=crashes['not_distracted'].isna().sum()
+mean_not_distracted=crashes['not_distracted'].mean()
+crashes['not_distracted']=crashes['not_distracted'].fillna(mean_not_distracted)
+print("Missing values in 'not distracted':",missing_not_distracted)
+print("Filled missing values with mean",mean_not_distracted,"\n")
