@@ -11,3 +11,9 @@ print(crashes)
 #1Create a NumPy array of total crashes from the dataset.
 total=crashes['total'].to_numpy()
 print("total crashes:",total[:10])
+
+
+#2Create a Series for alcohol-related crashes (alcohol)
+alcohol_series=pd.Series(crashes["alcohol"])
+print("2. Alcohol Series(first 5 values)")
+print(alcohol_series.head(),"\n")
