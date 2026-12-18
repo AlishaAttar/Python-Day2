@@ -32,3 +32,12 @@ tips['tip_percent']=(tips['tip']/tips['total_bill'])*100
 tips['tip_rank']=tips['tip_percent'].rank(ascending=False)
 print("\n top 5 ranked customers by tip percentage")
 print(tips[['total_bill','tip','tip_percent','tip_rank']].head())
+
+#5 scatter plot
+plt.figure(figsize=(8,6))
+plt.scatter(tips['total_bill'],tips['tip'])
+plt.xlabel('total bill($)')
+plt.ylabel('tip($)')
+plt.title('Scatter plot:total bill vs tip')
+plt.grid(True)
+plt.show()
